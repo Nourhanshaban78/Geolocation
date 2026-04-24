@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\visual studio\\Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\services\\ipservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\services\\ipservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\services\\ipapigeolocationservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\services\\ipapigeolocationservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\services\\countryservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\services\\countryservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\responses\\ipblockcheckresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\responses\\ipblockcheckresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\repositories\\inmemorycountryrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\repositories\\inmemorycountryrepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\repositories\\icountryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\repositories\\icountryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\repositories\\ilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\repositories\\ilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\dtos\\blockcountryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\dtos\\blockcountryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\controllers\\ipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\controllers\\ipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|e:\\visual studio\\assignment\\assignment\\controllers\\countriescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{614AF5D9-703D-8F03-CE27-C94E05E9C1E3}|Assignment\\Assignment.csproj|solutionrelative:assignment\\controllers\\countriescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IpService .cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Services\\IpService .cs",
+              "RelativeDocumentMoniker": "Assignment\\Services\\IpService .cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Services\\IpService .cs",
+              "RelativeToolTip": "Assignment\\Services\\IpService .cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:17:00.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IpApiGeoLocationService .cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Services\\IpApiGeoLocationService .cs",
+              "RelativeDocumentMoniker": "Assignment\\Services\\IpApiGeoLocationService .cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Services\\IpApiGeoLocationService .cs",
+              "RelativeToolTip": "Assignment\\Services\\IpApiGeoLocationService .cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:16:37.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CountryService .cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Services\\CountryService .cs",
+              "RelativeDocumentMoniker": "Assignment\\Services\\CountryService .cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Services\\CountryService .cs",
+              "RelativeToolTip": "Assignment\\Services\\CountryService .cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAowJIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:16:04.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IpBlockCheckResponse.cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Responses\\IpBlockCheckResponse.cs",
+              "RelativeDocumentMoniker": "Assignment\\Responses\\IpBlockCheckResponse.cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Responses\\IpBlockCheckResponse.cs",
+              "RelativeToolTip": "Assignment\\Responses\\IpBlockCheckResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:15:58.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InMemoryCountryRepository .cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\InMemoryCountryRepository .cs",
+              "RelativeDocumentMoniker": "Assignment\\Repositories\\InMemoryCountryRepository .cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\InMemoryCountryRepository .cs",
+              "RelativeToolTip": "Assignment\\Repositories\\InMemoryCountryRepository .cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:15:32.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICountryRepository.cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\ICountryRepository.cs",
+              "RelativeDocumentMoniker": "Assignment\\Repositories\\ICountryRepository.cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\ICountryRepository.cs",
+              "RelativeToolTip": "Assignment\\Repositories\\ICountryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:15:08.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILogRepository.cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\ILogRepository.cs",
+              "RelativeDocumentMoniker": "Assignment\\Repositories\\ILogRepository.cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Repositories\\ILogRepository.cs",
+              "RelativeToolTip": "Assignment\\Repositories\\ILogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:15:24.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BlockCountryRequest.cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\DTOs\\BlockCountryRequest.cs",
+              "RelativeDocumentMoniker": "Assignment\\DTOs\\BlockCountryRequest.cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\DTOs\\BlockCountryRequest.cs",
+              "RelativeToolTip": "Assignment\\DTOs\\BlockCountryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:14:56.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IpController.cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Controllers\\IpController.cs",
+              "RelativeDocumentMoniker": "Assignment\\Controllers\\IpController.cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Controllers\\IpController.cs",
+              "RelativeToolTip": "Assignment\\Controllers\\IpController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA9wDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:14:10.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CountriesController .cs",
+              "DocumentMoniker": "E:\\visual studio\\Assignment\\Assignment\\Controllers\\CountriesController .cs",
+              "RelativeDocumentMoniker": "Assignment\\Controllers\\CountriesController .cs",
+              "ToolTip": "E:\\visual studio\\Assignment\\Assignment\\Controllers\\CountriesController .cs",
+              "RelativeToolTip": "Assignment\\Controllers\\CountriesController .cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T19:13:49.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
